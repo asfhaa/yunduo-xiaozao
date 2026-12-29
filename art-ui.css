@@ -1,10 +1,10 @@
 /* 云朵小灶 · v27。底板九切保留圆角和下沿，中央始终是可选、可读的 HTML。 */
 :root {
-  --paper-btn: url('art/ui/ui-btn.png?v=27');
-  --honey-btn: url('art/ui/ui-btn-primary.png?v=27');
-  --round-btn: url('art/ui/ui-btn-circle.png?v=27');
-  --peach-tab: url('art/ui/ui-tab.png?v=27');
-  --cream-chip: url('art/ui/ui-chip.png?v=27');
+  --paper-btn: url('art/ui/ui-btn.webp?v=27');
+  --honey-btn: url('art/ui/ui-btn-primary.webp?v=27');
+  --round-btn: url('art/ui/ui-btn-circle.webp?v=27');
+  --peach-tab: url('art/ui/ui-tab.webp?v=27');
+  --cream-chip: url('art/ui/ui-chip.webp?v=27');
 }
 
 /* Cards, room occupants and movable furniture are their own hit areas, not plain buttons. */
@@ -60,14 +60,14 @@ nav .circle .nav-glyph {width:85%;height:83%;margin-bottom:13%}
 .fk-flip-back .ui-icon {width:46px;height:46px}
 .cell.empty .cell-plus, .done .wish strong, body :is(.fk-extras-x, .fk-extras-news-x) {
   color:transparent; text-shadow:none;
-  background:url('art/ui/ui-plus.png?v=27') center/contain no-repeat;
+  background:url('art/ui/ui-plus.webp?v=27') center/contain no-repeat;
 }
-.cell.empty.wet .cell-plus {background-image:url('art/ui/ui-water.png?v=27');opacity:1}
-.done .wish strong {width:1em;height:1em;background-image:url('art/ui/ui-check.png?v=27')}
-body .fk-extras-news-x {background-image:url('art/ui/ui-close.png?v=27')}
-body .fk-extras-x {background:url('art/ui/ui-close.png?v=27') center/56% no-repeat, var(--round-btn) center/123% no-repeat}
-.cell.ice-warning::before {content:'';background:url('art/ui/ui-snow.png?v=27') right top/1.25em no-repeat,linear-gradient(220deg,#ccf8ff 14%,transparent 39%)}
-.fk-cake-piece::before {content:'';width:1.24em;height:1.24em;background:url('art/ui/ui-heart.png?v=27') center/contain no-repeat}
+.cell.empty.wet .cell-plus {background-image:url('art/ui/ui-water.webp?v=27');opacity:1}
+.done .wish strong {width:1em;height:1em;background-image:url('art/ui/ui-check.webp?v=27')}
+body .fk-extras-news-x {background-image:url('art/ui/ui-close.webp?v=27')}
+body .fk-extras-x {background:url('art/ui/ui-close.webp?v=27') center/56% no-repeat, var(--round-btn) center/123% no-repeat}
+.cell.ice-warning::before {content:'';background:url('art/ui/ui-snow.webp?v=27') right top/1.25em no-repeat,linear-gradient(220deg,#ccf8ff 14%,transparent 39%)}
+.fk-cake-piece::before {content:'';width:1.24em;height:1.24em;background:url('art/ui/ui-heart.webp?v=27') center/contain no-repeat}
 
 /* Only the text run occupied by a pictogram is displaced. Never hide prices or labels. */
 .ui-glyph {
@@ -85,28 +85,28 @@ body .fk-extras-x {background:url('art/ui/ui-close.png?v=27') center/56% no-repe
 .fk-home-btns button::before, .fk-medal-lock::before, .fk-badge.fk-rarity-4::before,
 [data-act="settings-daily"]::before, [data-act="medals-tier"][data-tier="3"]::before {
   content:'';display:inline-block;width:1.22em;height:1.22em;vertical-align:-.23em;flex:none;
-  background:url('art/ui/ui-build.png?v=27') center/contain no-repeat;
+  background:url('art/ui/ui-build.webp?v=27') center/contain no-repeat;
 }
-.fk-home-btns [data-act="village-home"]::before {background-image:url('art/ui/ui-enter.png?v=27')}
-.fk-badge.fk-rarity-4::before {background-image:url('art/ui/ui-medal-tier-5.png?v=27')}
-.fk-medal-lock::before {background-image:url('art/ui/ui-medal-lock.png?v=27')}
-[data-act="settings-daily"]::before {background-image:url('art/ui/ui-tip.png?v=27')}
-[data-act="medals-tier"][data-tier="3"]::before {background-image:url('art/ui/ui-rainbow.png?v=27')}
+.fk-home-btns [data-act="village-home"]::before {background-image:url('art/ui/ui-enter.webp?v=27')}
+.fk-badge.fk-rarity-4::before {background-image:url('art/ui/ui-medal-tier-5.webp?v=27')}
+.fk-medal-lock::before {background-image:url('art/ui/ui-medal-lock.webp?v=27')}
+[data-act="settings-daily"]::before {background-image:url('art/ui/ui-tip.webp?v=27')}
+[data-act="medals-tier"][data-tier="3"]::before {background-image:url('art/ui/ui-rainbow.webp?v=27')}
 
 /* Preserve the v26 full-body art. In rooms reserve a line below the owner's face. */
 #diners .avatar .ui-guest, .fk-look .fk-look-avatar img, .fk-dress-face img, .fk-photo-face img {display:none}
 .fk-portrait .fk-look-avatar .ui-icon {display:none}
 .fk-portrait .fk-look-avatar:has(.ui-icon) {
-  background:url('art/character-dudu-full.png?v=26') center/contain no-repeat;
+  background:url('art/character-dudu-full.webp?v=26') center/contain no-repeat;
 }
 #sheet .fk-room .fk-room-owner {justify-content:flex-end}
 #sheet .fk-room .fk-room-owner img {display:none}
 #sheet .fk-room[data-home="1"] .fk-room-owner {
-  background:url('art/character-nuonuo-avatar.png?v=27') center 2px/32px 32px no-repeat !important;
+  background:url('art/character-nuonuo-avatar.webp?v=27') center 2px/32px 32px no-repeat !important;
 }
 #sheet .fk-room[data-home="2"] .fk-room-owner {
-  background:url('art/character-jiujiu-avatar.png?v=27') center 2px/32px 32px no-repeat !important;
+  background:url('art/character-jiujiu-avatar.webp?v=27') center 2px/32px 32px no-repeat !important;
 }
 #sheet .fk-room[data-home="3"] .fk-room-owner {
-  background:url('art/character-dudu-avatar.png?v=27') center 2px/32px 32px no-repeat !important;
+  background:url('art/character-dudu-avatar.webp?v=27') center 2px/32px 32px no-repeat !important;
 }

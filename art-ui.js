@@ -1,7 +1,7 @@
 // PNG view layer for the existing CloudArt / CloudFood slots. No game or save state.
 (() => {
   'use strict';
-  const png = key => `art/ui/${key}.png?v=27`;
+  const png = key => `art/ui/${key}.webp?v=27`;
   const guests = ['rongrong', 'nuonuo', 'jiujiu', 'dudu'];
   const icons = new Set('brand village coin gem timer plate supply gacha closet medals moreGames pause down prank bun tip'.split(' '));
   window.CloudArt = {
@@ -11,7 +11,7 @@
     },
     guest(i) {
       const name = guests[i] || guests[0];
-      return `<img class="ui-guest" src="art/character-${name}-full.png?v=26" alt="" draggable="false">`;
+      return `<img class="ui-guest" src="art/character-${name}-full.webp?v=26" alt="" draggable="false">`;
     }
   };
   window.CloudFood = {

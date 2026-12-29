@@ -1,24 +1,24 @@
 /* 云朵小灶 · 8 张原创场景/房间背景接入（仅覆盖背景，不改布局与交互） */
 #scene::before{
-  background:url('art/bg-kitchen.png?v=24') center/cover no-repeat;
+  background:url('art/bg-kitchen.webp?v=24') center/cover no-repeat;
   opacity:.62;
   mix-blend-mode:normal;
 }
 #sheet .fk-panel:has(.fk-home-list) .fk-scroll{
-  background:url('art/bg-village.png?v=24') center top/100% auto no-repeat,linear-gradient(#fff5df,#ffebcf);
+  background:url('art/bg-village.webp?v=24') center top/100% auto no-repeat,linear-gradient(#fff5df,#ffebcf);
 }
 #sheet .fk-panel:has(.fk-banquet-list) .fk-scroll,
 #sheet .fk-panel:has(.fk-banquet-item) .fk-scroll{
-  background:url('art/bg-banquet.png?v=24') center top/100% auto no-repeat,linear-gradient(#fff5df,#ffebcf);
+  background:url('art/bg-banquet.webp?v=24') center top/100% auto no-repeat,linear-gradient(#fff5df,#ffebcf);
 }
 .fk-spirit-game{
-  background:url('art/bg-spirit.png?v=24') center top/100% auto no-repeat,linear-gradient(#fff9e8,#ffe1a9);
+  background:url('art/bg-spirit.webp?v=24') center top/100% auto no-repeat,linear-gradient(#fff9e8,#ffe1a9);
   border-radius:14px;
 }
-.fk-room[data-home="0"]{background:url('art/room-0.png?v=24') center/cover no-repeat}
-.fk-room[data-home="1"]{background:url('art/room-1.png?v=24') center/cover no-repeat}
-.fk-room[data-home="2"]{background:url('art/room-2.png?v=24') center/cover no-repeat}
-.fk-room[data-home="3"]{background:url('art/room-3.png?v=24') center/cover no-repeat}
+.fk-room[data-home="0"]{background:url('art/room-0.webp?v=24') center/cover no-repeat}
+.fk-room[data-home="1"]{background:url('art/room-1.webp?v=24') center/cover no-repeat}
+.fk-room[data-home="2"]{background:url('art/room-2.webp?v=24') center/cover no-repeat}
+.fk-room[data-home="3"]{background:url('art/room-3.webp?v=24') center/cover no-repeat}
 .fk-room.dark[data-home]{filter:brightness(.62)}
 
 /* fresh 线新图接入（仅换画面，不改 DOM/玩法逻辑） */
@@ -30,9 +30,9 @@
   background-position:center bottom;
   background-size:contain;
 }
-#diners .customer[data-guest="0"] .avatar{background-image:url('art/character-rongrong-full.png?v=26')}
-#diners .customer[data-guest="1"] .avatar{background-image:url('art/character-nuonuo-full.png?v=26')}
-#diners .customer[data-guest="2"] .avatar{background-image:url('art/character-jiujiu-full.png?v=26')}
+#diners .customer[data-guest="0"] .avatar{background-image:url('art/character-rongrong-full.webp?v=26')}
+#diners .customer[data-guest="1"] .avatar{background-image:url('art/character-nuonuo-full.webp?v=26')}
+#diners .customer[data-guest="2"] .avatar{background-image:url('art/character-jiujiu-full.webp?v=26')}
 #diners .customer[data-guest="0"] .avatar svg,
 #diners .customer[data-guest="1"] .avatar svg,
 #diners .customer[data-guest="2"] .avatar svg{display:none}
@@ -41,7 +41,7 @@
 #sheet [data-act="closet-equip"][data-n="0"] .fk-look-avatar,
 #sheet .fk-dress-row:nth-child(1) .fk-dress-face,
 #sheet .fk-photo-person:nth-child(1) .fk-photo-face{
-  background-image:url('art/character-rongrong-full.png?v=26') !important;
+  background-image:url('art/character-rongrong-full.webp?v=26') !important;
   background-repeat:no-repeat !important;background-position:center center !important;background-size:contain !important;
 }
 #sheet [data-act="closet-equip"][data-n="0"] .fk-look-avatar svg,
@@ -50,7 +50,7 @@
 #sheet [data-act="closet-equip"][data-n="1"] .fk-look-avatar,
 #sheet .fk-dress-row:nth-child(2) .fk-dress-face,
 #sheet .fk-photo-person:nth-child(2) .fk-photo-face{
-  background-image:url('art/character-nuonuo-full.png?v=26') !important;
+  background-image:url('art/character-nuonuo-full.webp?v=26') !important;
   background-repeat:no-repeat !important;background-position:center center !important;background-size:contain !important;
 }
 #sheet [data-act="closet-equip"][data-n="1"] .fk-look-avatar svg,
@@ -59,7 +59,7 @@
 #sheet [data-act="closet-equip"][data-n="2"] .fk-look-avatar,
 #sheet .fk-dress-row:nth-child(3) .fk-dress-face,
 #sheet .fk-photo-person:nth-child(3) .fk-photo-face{
-  background-image:url('art/character-jiujiu-full.png?v=26') !important;
+  background-image:url('art/character-jiujiu-full.webp?v=26') !important;
   background-repeat:no-repeat !important;background-position:center center !important;background-size:contain !important;
 }
 #sheet [data-act="closet-equip"][data-n="2"] .fk-look-avatar svg,
@@ -68,7 +68,7 @@
 #sheet [data-act="closet-equip"][data-n="3"] .fk-look-avatar,
 #sheet .fk-dress-row:nth-child(4) .fk-dress-face,
 #sheet .fk-photo-person:nth-child(4) .fk-photo-face{
-  background-image:url('art/character-dudu-full.png?v=26') !important;
+  background-image:url('art/character-dudu-full.webp?v=26') !important;
   background-repeat:no-repeat !important;background-position:center center !important;background-size:contain !important;
 }
 #sheet [data-act="closet-equip"][data-n="3"] .fk-look-avatar svg,
@@ -77,13 +77,13 @@
 
 /* 家园小屋主人头像：绒绒用专属头像 */
 #sheet .fk-room[data-home="0"] .fk-room-owner{
-  background:url('art/character-rongrong-avatar.png?v=26') center 2px/32px 32px no-repeat !important;
+  background:url('art/character-rongrong-avatar.webp?v=26') center 2px/32px 32px no-repeat !important;
 }
 #sheet .fk-room[data-home="0"] .fk-room-owner svg{display:none}
 
 /* 宴会相册的「云朵小灶合影」改用四人合照原画 */
 #sheet .fk-photo:not(.fk-portrait){
-  background:url('art/ref-four-friends.png?v=26') center/cover no-repeat !important;
+  background:url('art/ref-four-friends.webp?v=26') center/cover no-repeat !important;
   aspect-ratio:16/10;
   display:flex;
   flex-direction:column;
