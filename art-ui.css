@@ -1,0 +1,112 @@
+/* 云朵小灶 · v27。底板九切保留圆角和下沿，中央始终是可选、可读的 HTML。 */
+:root {
+  --paper-btn: url('art/ui/ui-btn.png?v=27');
+  --honey-btn: url('art/ui/ui-btn-primary.png?v=27');
+  --round-btn: url('art/ui/ui-btn-circle.png?v=27');
+  --peach-tab: url('art/ui/ui-tab.png?v=27');
+  --cream-chip: url('art/ui/ui-chip.png?v=27');
+}
+
+/* Cards, room occupants and movable furniture are their own hit areas, not plain buttons. */
+:is(#sheet, body) .fk-btn:not(.fk-look, .fk-flip-card, .fk-catalog-cell, .fk-room-window,
+    .fk-room-owner, .fk-room-baby, .fk-decor-item, .fk-map-cell),
+#sheet .fk-back-bottom, #hint .mini, #hints .fk-feast .mini, .fk-special-cell,
+body .fk-spirit-btn, body .fk-spirit-back, body .fk-extras-btn,
+#level, #supply, #purse, #village, nav .circle b, #sheet :is(.fk-chip, .fk-order-chip) {
+  background: transparent !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+  border-image: var(--skin, var(--paper-btn)) 162 fill / 14px / 3.5px stretch;
+  color: #643414;
+  text-shadow: 0 1px #fff5d8;
+}
+#sheet :is(.fk-btn-primary, .fk-tab.on), .fk-result-actions .fk-btn-primary,
+#hint .mini.good, #hints .fk-feast .mini.good, #supply, #level,
+body .fk-extras-btn:not(.fk-extras-btn-ghost), body .fk-spirit-btn.primary { --skin:var(--honey-btn) }
+#sheet :is(.fk-btn-warm, .fk-tab:not(.on)) { --skin:var(--peach-tab) }
+#sheet .fk-btn.fk-btn-danger { --skin:var(--peach-tab); color:#952b21 }
+#sheet .fk-tab.on {font-weight:1000; text-decoration:underline; text-underline-offset:3px}
+#sheet :is(.fk-chip, .fk-order-chip, .fk-placed-tag), #purse, #village, nav .circle b {
+  --skin: var(--cream-chip);
+  border-image-slice: 217 fill;
+  border-image-width: 17px;
+  border-image-outset: 3px;
+}
+#sheet .fk-chip-gem {color:#285c7c}
+#sheet .fk-dialog-foot {background:#fff2d5}
+#sheet .fk-map-cell {background-image:var(--paper-btn); background-size:124% 124%; background-position:center; background-blend-mode:multiply}
+#sheet .fk-map-cell.next {background-image:var(--honey-btn)}
+nav .circle > span, #pause, body .fk-spirit-close, body .fk-extras-x {
+  background:var(--round-btn) center / 123% 123% no-repeat;
+  border-color:transparent;
+  box-shadow:none;
+}
+
+/* Header, progress rail and five navigation icons. */
+[data-cloud-icon] > .ui-icon, .ui-guest {width:100%; height:100%; min-height:0}
+#walletGems:empty {display:none}
+#walletGems .ui-icon {width:1.28em; height:1.28em}
+#pause [data-cloud-icon] {width:64%;height:64%}
+#level [data-cloud-icon] {display:inline-block;width:.86em;height:.86em;margin-left:.13em;vertical-align:-.1em}
+#level {display:flex;align-items:center;justify-content:center}
+nav .circle .nav-glyph {width:85%;height:83%;margin-bottom:13%}
+#supply b {bottom:12%}
+.cell-emoji :is(.cloud-food,.ui-icon), .food-emoji .cloud-food,
+.fk-night-order .cloud-food, .fk-night-input .cloud-food, .fk-special-cell :is(.cloud-food,.ui-icon),
+#sheet .cloud-food {width:1em;height:1em}
+#sheet .fk-chain-emoji .cloud-food {width:clamp(30px,10vw,43px);height:auto}
+#sheet .fk-order-chip .cloud-food {width:23px;height:23px}
+.fk-chip .ui-icon {width:22px;height:22px}
+.fk-flip-back .ui-icon {width:46px;height:46px}
+.cell.empty .cell-plus, .done .wish strong, body :is(.fk-extras-x, .fk-extras-news-x) {
+  color:transparent; text-shadow:none;
+  background:url('art/ui/ui-plus.png?v=27') center/contain no-repeat;
+}
+.cell.empty.wet .cell-plus {background-image:url('art/ui/ui-water.png?v=27');opacity:1}
+.done .wish strong {width:1em;height:1em;background-image:url('art/ui/ui-check.png?v=27')}
+body .fk-extras-news-x {background-image:url('art/ui/ui-close.png?v=27')}
+body .fk-extras-x {background:url('art/ui/ui-close.png?v=27') center/56% no-repeat, var(--round-btn) center/123% no-repeat}
+.cell.ice-warning::before {content:'';background:url('art/ui/ui-snow.png?v=27') right top/1.25em no-repeat,linear-gradient(220deg,#ccf8ff 14%,transparent 39%)}
+.fk-cake-piece::before {content:'';width:1.24em;height:1.24em;background:url('art/ui/ui-heart.png?v=27') center/contain no-repeat}
+
+/* Only the text run occupied by a pictogram is displaced. Never hide prices or labels. */
+.ui-glyph {
+  display:inline-block; flex:0 0 auto; width:1.25em; height:1.25em; line-height:1;
+  background:center/contain no-repeat; vertical-align:-.26em;
+  overflow:hidden; text-indent:-999em; white-space:nowrap; pointer-events:none;
+}
+.fk-catalog-emoji .ui-glyph {width:2.15em; height:2.15em}
+.fk-flip-emoji .ui-glyph, .fk-decor-emoji .ui-glyph {width:1.4em; height:1.4em}
+.fk-map-marks .ui-glyph {width:1.08em; height:1.08em}
+.fk-warehouse-emoji .ui-glyph, .fk-mail-icon .ui-glyph, .fk-medal-icon .ui-glyph,
+.fk-home-art .ui-glyph, .fk-banquet-icon > span > .ui-glyph {width:95%;height:95%}
+.fk-banquet-icon > span > .ui-glyph {display:block; background-color:transparent}
+.fk-spirit-cell .ui-glyph {width:1em; height:1em;vertical-align:top}
+.fk-home-btns button::before, .fk-medal-lock::before, .fk-badge.fk-rarity-4::before,
+[data-act="settings-daily"]::before, [data-act="medals-tier"][data-tier="3"]::before {
+  content:'';display:inline-block;width:1.22em;height:1.22em;vertical-align:-.23em;flex:none;
+  background:url('art/ui/ui-build.png?v=27') center/contain no-repeat;
+}
+.fk-home-btns [data-act="village-home"]::before {background-image:url('art/ui/ui-enter.png?v=27')}
+.fk-badge.fk-rarity-4::before {background-image:url('art/ui/ui-medal-tier-5.png?v=27')}
+.fk-medal-lock::before {background-image:url('art/ui/ui-medal-lock.png?v=27')}
+[data-act="settings-daily"]::before {background-image:url('art/ui/ui-tip.png?v=27')}
+[data-act="medals-tier"][data-tier="3"]::before {background-image:url('art/ui/ui-rainbow.png?v=27')}
+
+/* Preserve the v26 full-body art. In rooms reserve a line below the owner's face. */
+#diners .avatar .ui-guest, .fk-look .fk-look-avatar img, .fk-dress-face img, .fk-photo-face img {display:none}
+.fk-portrait .fk-look-avatar .ui-icon {display:none}
+.fk-portrait .fk-look-avatar:has(.ui-icon) {
+  background:url('art/character-dudu-full.png?v=26') center/contain no-repeat;
+}
+#sheet .fk-room .fk-room-owner {justify-content:flex-end}
+#sheet .fk-room .fk-room-owner img {display:none}
+#sheet .fk-room[data-home="1"] .fk-room-owner {
+  background:url('art/character-nuonuo-avatar.png?v=27') center 2px/32px 32px no-repeat !important;
+}
+#sheet .fk-room[data-home="2"] .fk-room-owner {
+  background:url('art/character-jiujiu-avatar.png?v=27') center 2px/32px 32px no-repeat !important;
+}
+#sheet .fk-room[data-home="3"] .fk-room-owner {
+  background:url('art/character-dudu-avatar.png?v=27') center 2px/32px 32px no-repeat !important;
+}

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="62" viewBox="0 0 144 62" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="red" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f39a86"/>
+      <stop offset=".34" stop-color="#e97872"/>
+      <stop offset="1" stop-color="#c85e63"/>
+    </linearGradient>
+    <linearGradient id="cream" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff7e5"/>
+      <stop offset=".6" stop-color="#ffeaca"/>
+      <stop offset="1" stop-color="#e4bd9c"/>
+    </linearGradient>
+    <filter id="clothShadow" x="-20%" y="-30%" width="140%" height="170%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.5" result="blur"/>
+      <feOffset dy="2"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".34"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <!-- a seamless two-stripe fabric tile: red stripe, cream stripe, red stripe -->
+  <g filter="url(#clothShadow)" stroke="#a6535c" stroke-width="1.5" stroke-linejoin="round">
+    <path d="M-1 0H48V33 C48 48 36 60 24 60 C12 60 0 48-1 33Z" fill="url(#red)"/>
+    <path d="M48 0H96V33 C96 48 84 60 72 60 C60 60 48 48 48 33Z" fill="url(#cream)" stroke="#c9947d"/>
+    <path d="M96 0H145V33 C145 48 133 60 121 60 C109 60 97 48 96 33Z" fill="url(#red)"/>
+  </g>
+  <!-- top seam and stitched edge -->
+  <path d="M0 2 H144" fill="none" stroke="#fff4d9" stroke-opacity=".7" stroke-width="3"/>
+  <path d="M0 6 H144" fill="none" stroke="#a9555d" stroke-opacity=".28" stroke-width="1.5" stroke-dasharray="2 3"/>
+  <path d="M1 33 C2 48 12 61 24 61 C36 61 47 48 48 33 M48 33 C49 48 60 61 72 61 C84 61 95 48 96 33 M96 33 C97 48 109 61 121 61 C133 61 143 48 144 33" fill="none" stroke="#fff0d5" stroke-opacity=".68" stroke-width="2.5"/>
+  <!-- fabric highlight folds -->
+  <path d="M7 6 Q18 15 18 36 T23 53 M39 6 Q30 16 30 36 T25 53 M55 6 Q66 15 66 36 T71 53 M87 6 Q78 16 78 36 T73 53 M103 6 Q114 15 114 36 T119 53 M135 6 Q126 16 126 36 T121 53" fill="none" stroke="#fff5e0" stroke-opacity=".4" stroke-width="2"/>
+  <path d="M4 8 H44 M52 8 H92 M100 8 H140" fill="none" stroke="#fff9e8" stroke-opacity=".55" stroke-width="2"/>
+</svg>

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#ffc370">
+<title>云朵小灶 · 离线版</title>
+<link rel="icon" type="image/png" href="art/ui/ui-brand.png?v=27">
+<link rel="stylesheet" href="style.css?v=23">
+<link rel="stylesheet" href="panels.css?v=23">
+<link rel="stylesheet" href="art-bg.css?v=26">
+<link rel="stylesheet" href="art-ui.css?v=27">
+</head>
+<body>
+<main id="scene">
+  <div id="light" aria-hidden="true"></div>
+  <header>
+     <button id="brand" type="button" aria-label="云朵小灶，查看玩法"><span class="brand-mark" data-cloud-icon="brand" aria-hidden="true"></span><span class="brand-label">云朵<wbr>小灶</span></button>
+     <button id="village" type="button" aria-label="家园和钻石">
+       <span class="village-mark" data-cloud-icon="village" aria-hidden="true"></span>
+       <b>家园</b><span id="walletGems" data-cloud-icon="gem"></span>
+    </button>
+    <div id="wallet">
+       <button id="purse" type="button" aria-label="金币，去抽卡"><span class="coin-mark" data-cloud-icon="coin" aria-hidden="true"></span><b id="gold"></b></button>
+      <button id="pause" type="button" aria-label="暂停和设置"><span data-cloud-icon="pause" aria-hidden="true"></span></button>
+    </div>
+  </header>
+
+  <div id="studio">
+    <section id="diners" aria-label="客人和订单"></section>
+    <section id="rail">
+      <button id="level" type="button" aria-label="选择关卡"><span id="map"></span><span data-cloud-icon="down" aria-hidden="true"></span></button>
+       <button id="timer" type="button" aria-label="剩余时间和完美奖励"><span class="timer-art" data-cloud-icon="timer" aria-hidden="true"></span><span id="bar"><i></i><em></em></span><b id="seconds"></b></button>
+       <button id="num" type="button" aria-label="查看上菜进度"><span></span><span class="num-mark" data-cloud-icon="plate" aria-hidden="true"></span></button>
+    </section>
+    <section id="board" aria-label="合成案板"></section>
+    <div id="hints"><div id="hint" aria-live="polite"></div></div>
+    <nav aria-label="厨房菜单">
+      <a id="moreGames" class="circle" href="https://github.com/asfhaa/yunduo-xiaozao" target="_blank" rel="noopener" aria-label="更多游戏">
+         <span><i class="nav-glyph" data-cloud-icon="moreGames" aria-hidden="true"></i></span><b>更多游戏</b>
+      </a>
+       <button id="medals" class="circle" type="button" aria-label="成就"><span><i class="nav-glyph" data-cloud-icon="medals" aria-hidden="true"></i></span><b>成就</b></button>
+       <button id="supply" type="button" aria-label="取食材"><span class="nav-glyph" data-cloud-icon="supply" aria-hidden="true"></span><b>取食材</b></button>
+       <button id="gacha" class="circle" type="button" aria-label="抽卡"><span><i class="nav-glyph" data-cloud-icon="gacha" aria-hidden="true"></i></span><b>抽卡</b></button>
+       <button id="closet" class="circle" type="button" aria-label="衣橱"><span><i class="nav-glyph" data-cloud-icon="closet" aria-hidden="true"></i></span><b>衣橱</b></button>
+    </nav>
+  </div>
+</main>
+<div id="fx" aria-hidden="true"></div>
+<dialog id="dialog" aria-labelledby="heading"><div id="sheet"></div></dialog>
+<div id="snack" aria-live="polite"></div>
+
+<script src="kitchen-meta-data.js?v=23"></script>
+<script src="kitchen-levels.js?v=23"></script>
+<script src="kitchen-core.js?v=23"></script>
+<script src="kitchen-meta.js?v=23"></script>
+<script src="kitchen-special.js?v=23"></script>
+<script src="kitchen-interactions.js?v=23"></script>
+<script src="kitchen-save.js?v=23"></script>
+<script src="kitchen-news.js?v=23"></script>
+<script src="kitchen-gacha-state.js?v=23"></script>
+<script src="kitchen-spirit.js?v=23"></script>
+<script src="kitchen-spirit-ui.js?v=23"></script>
+<script src="kitchen-extras-ui.js?v=23"></script>
+<script src="art-ui.js?v=27"></script>
+<script src="kitchen-panels.js?v=23"></script>
+<script src="app.js?v=23"></script>
+</body>
+</html>
